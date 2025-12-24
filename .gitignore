@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+dist/
+installer-output/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+venv_old_python310/
+env/
+ENV/
+
+# Test data
+test-search-data/
+
+# User data
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+/documents
